@@ -25,6 +25,6 @@ I gravitate toward greenfield work — new systems and unsolved problems over ma
 
 <div align="center">
 
-Open to talking backend architecture, multi-agent systems, or Vinted arbitrage.
+Let`s be in touch.
 
 </div>
